@@ -117,17 +117,17 @@ I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, an
       <code>React 19</code> · <code>TypeScript</code> · <code>Vite 8</code> · <code>Vitest</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mohammed790/express">
-        <strong>⚙️ Express 5 CRUD &amp; Node.js Internals</strong>
+      <a href="https://github.com/mohammed790/ux-ai-studio">
+        <strong>🎯 UX-AI Studio — Accessibility &amp; Heuristic Auditor</strong>
       </a>
       <br/><br/>
-      Backend engineering deep-dive covering the Node.js runtime and REST API design:
+      AI-assisted UI/UX critique engine, WCAG 2.1 contrast calculator &amp; design token exporter:
       <ul>
-        <li>🌐 <strong>Express 5 RESTful CRUD</strong> service backed by native <code>fs</code> &amp; <code>JSON</code> persistence</li>
-        <li>🧠 <strong>Node.js Internals</strong> exercises exploring event loop &amp; streams</li>
-        <li>🧪 Includes ready-to-import <strong>Postman collection</strong> for endpoint testing</li>
+        <li>🎨 <strong>Real-time WCAG 2.1 Engine</strong> with exact luminance ratios &amp; AA/AAA grading</li>
+        <li>🤖 <strong>Nielsen Heuristic Audit (0–100)</strong> + one-click <strong>AI Auto-Fix</strong> &amp; live preview</li>
+        <li>📦 <strong>W3C Design Tokens JSON</strong> export + Vitest unit test suite &amp; GitHub Actions CI</li>
       </ul>
-      <code>Node.js</code> · <code>Express 5</code> · <code>JSON</code> · <code>Postman</code>
+      <code>React 19</code> · <code>TypeScript</code> · <code>WCAG a11y</code> · <code>JSON Tokens</code> · <code>Vitest</code>
     </td>
   </tr>
 </table>
@@ -138,12 +138,8 @@ I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, an
 
 <div align="center">
 
-<!-- Automated Contribution Snake (updates daily via GitHub Actions) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammed790/mohammed790/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohammed790/mohammed790/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/mohammed790/mohammed790/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<!-- Auto-Synced Live Contribution Activity & Animated Snake (updates every 6h via GitHub Actions) -->
+<img alt="Mohammed Adel — Live GitHub Contribution Activity & Snake" src="https://raw.githubusercontent.com/mohammed790/mohammed790/output/contribution-activity.svg" width="100%" />
 
 </div>
 
