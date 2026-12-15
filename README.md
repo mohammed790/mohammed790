@@ -16,9 +16,11 @@
 <a href="https://www.linkedin.com/in/mohammed-adel-69a8041b4/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Adel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+&nbsp;
 <a href="https://github.com/mohammed790?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-Explore%20Work-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
 </a>
+&nbsp;
 <img src="https://img.shields.io/badge/Location-Giza%2C%20Egypt-10B981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Giza, Egypt" />
 
 </div>
@@ -133,13 +135,6 @@ I'm **Mohammed Adel**, a **Software Engineer** passionate about crafting fast, r
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohammed790/mohammed790/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/mohammed790/mohammed790/output/github-contribution-grid-snake-dark.svg" />
 </picture>
-
-<br/>
-
-<!-- Activity Graph -->
-<a href="https://github.com/mohammed790">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammed790&bg_color=0B1120&color=38BDF8&line=818CF8&point=34D399&area=true&hide_border=true&custom_title=Mohammed%27s%20Contribution%20Graph" alt="Mohammed's GitHub Activity Graph" width="100%" />
-</a>
 
 </div>
 
