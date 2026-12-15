@@ -113,7 +113,7 @@
       <text x="309" y="20.5" text-anchor="middle" fill="#6EE7B7" font-size="13" font-weight="600" class="mono">UI/UX Design</text>
 
       <rect x="384" y="0" width="96" height="32" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#F472B6" stroke-opacity="0.32" stroke-width="1"/>
-      <text x="432" y="20.5" text-anchor="middle" fill="#F9A8D4" font-size="13" font-weight="600" class="mono">Testing</text>
+      <text x="432" y="20.5" text-anchor="middle" fill="#F9A8D4" font-size="13" font-weight="600" class="mono">Node.js</text>
 
       <rect x="492" y="0" width="92" height="32" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#FBBF24" stroke-opacity="0.32" stroke-width="1"/>
       <text x="538" y="20.5" text-anchor="middle" fill="#FDE68A" font-size="13" font-weight="600" class="mono">AI &amp; ML</text>
@@ -144,7 +144,7 @@
         <tspan fill="#7DD3FC">design</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#F9A8D4">"Product"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#F9A8D4">"UI/UX"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#F9A8D4">"Figma"</tspan><tspan fill="#94A3B8">],</tspan>
       </text>
       <text x="782" y="202" font-size="13.5" class="mono">
-        <tspan fill="#7DD3FC">craft</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#A5B4FC">"AI/ML"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A5B4FC">"Testing"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A5B4FC">"Linux"</tspan><tspan fill="#94A3B8">],</tspan>
+        <tspan fill="#7DD3FC">craft</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#A5B4FC">"AI/ML"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A5B4FC">"Linux"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A5B4FC">"SOLID"</tspan><tspan fill="#94A3B8">],</tspan>
       </text>
       <text x="782" y="226" font-size="13.5" class="mono">
         <tspan fill="#7DD3FC">mindset</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#6EE7B7">"Never stops learning"</tspan>
