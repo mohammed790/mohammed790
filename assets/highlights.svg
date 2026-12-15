@@ -1,0 +1,58 @@
+<svg width="1200" height="176" viewBox="0 0 1200 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c1Bg" x1="0" y1="0" x2="386" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="386" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="386" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="386" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Card 1: Full-Stack Engineering -->
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="384" height="174" rx="16" fill="url(#c1Bg)" stroke="url(#b1)" stroke-width="1.2"/>
+    <rect x="22" y="22" width="128" height="24" rx="12" fill="#38BDF8" fill-opacity="0.14"/>
+    <text x="86" y="38" text-anchor="middle" fill="#7DD3FC" font-size="11.5" font-weight="700" letter-spacing="0.6" class="mono">ENGINEERING</text>
+    <text x="22" y="76" fill="#F8FAFC" font-size="20" font-weight="700" class="sans">Full-Stack Web Systems</text>
+    <text x="22" y="104" fill="#94A3B8" font-size="13.5" class="sans">React 19 · Next.js · TypeScript · Tailwind</text>
+    <text x="22" y="126" fill="#94A3B8" font-size="13.5" class="sans">Node.js · Express 5 · Laravel · Python · SQL</text>
+    <text x="22" y="154" fill="#38BDF8" font-size="12" font-weight="600" class="mono">Optimistic UI · RBAC · REST &amp; WebSockets</text>
+  </g>
+
+  <!-- Card 2: Product & UI/UX Design -->
+  <g transform="translate(407, 0)">
+    <rect x="1" y="1" width="384" height="174" rx="16" fill="url(#c1Bg)" stroke="url(#b2)" stroke-width="1.2"/>
+    <rect x="22" y="22" width="146" height="24" rx="12" fill="#C084FC" fill-opacity="0.14"/>
+    <text x="95" y="38" text-anchor="middle" fill="#D8B4FE" font-size="11.5" font-weight="700" letter-spacing="0.6" class="mono">PRODUCT DESIGN</text>
+    <text x="22" y="76" fill="#F8FAFC" font-size="20" font-weight="700" class="sans">UI/UX &amp; Design Systems</text>
+    <text x="22" y="104" fill="#94A3B8" font-size="13.5" class="sans">Google Professional UX Certified</text>
+    <text x="22" y="126" fill="#94A3B8" font-size="13.5" class="sans">Ex-Dailymealz (KSA) · Ex-webocean (UK)</text>
+    <text x="22" y="154" fill="#E879F9" font-size="12" font-weight="600" class="mono">Figma · Adobe XD · a11y · Prototyping</text>
+  </g>
+
+  <!-- Card 3: Teaching, AI & Craft -->
+  <g transform="translate(814, 0)">
+    <rect x="1" y="1" width="384" height="174" rx="16" fill="url(#c1Bg)" stroke="url(#b3)" stroke-width="1.2"/>
+    <rect x="22" y="22" width="160" height="24" rx="12" fill="#34D399" fill-opacity="0.14"/>
+    <text x="102" y="38" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="700" letter-spacing="0.6" class="mono">TEACHING &amp; AI/ML</text>
+    <text x="22" y="76" fill="#F8FAFC" font-size="20" font-weight="700" class="sans">Instructor &amp; Builder</text>
+    <text x="22" y="104" fill="#94A3B8" font-size="13.5" class="sans">Programming Instructor @ iSchool</text>
+    <text x="22" y="126" fill="#94A3B8" font-size="13.5" class="sans">B.Sc. CS &amp; Game Dev · Unity · Godot · Dart</text>
+    <text x="22" y="154" fill="#34D399" font-size="12" font-weight="600" class="mono">AI/ML · Vitest · Linux OS · SOLID</text>
+  </g>
+</svg>
