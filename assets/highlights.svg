@@ -53,6 +53,6 @@
     <text x="22" y="76" fill="#F8FAFC" font-size="20" font-weight="700" class="sans">Instructor &amp; Builder</text>
     <text x="22" y="104" fill="#94A3B8" font-size="13.5" class="sans">Programming Instructor @ iSchool</text>
     <text x="22" y="126" fill="#94A3B8" font-size="13.5" class="sans">B.Sc. CS &amp; Game Dev · Unity · Godot · Dart</text>
-    <text x="22" y="154" fill="#34D399" font-size="12" font-weight="600" class="mono">AI/ML · Vitest · Linux OS · SOLID</text>
+    <text x="22" y="154" fill="#34D399" font-size="12" font-weight="600" class="mono">AI/ML · Linux OS · OOP · SOLID</text>
   </g>
 </svg>
