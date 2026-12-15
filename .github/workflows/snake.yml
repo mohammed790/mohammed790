@@ -1,8 +1,8 @@
-name: Generate Contribution Snake
+name: Generate Contribution Activity
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -16,15 +16,21 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate github-contribution-grid-snake.svg
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Push snake SVGs to the output branch
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate live contribution activity & snake SVG
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          OUTPUT_PATH: dist/contribution-activity.svg
+        run: node .github/scripts/generate-activity.mjs
+
+      - name: Push activity SVG to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
