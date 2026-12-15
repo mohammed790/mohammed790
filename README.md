@@ -135,8 +135,12 @@ I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, an
 
 <div align="center">
 
-<!-- Auto-Synced Live Contribution Activity & Animated Snake (updates every 6h via GitHub Actions) -->
-<img alt="Mohammed Adel — Live GitHub Contribution Activity & Snake" src="https://raw.githubusercontent.com/mohammed790/mohammed790/output/contribution-activity.svg" width="100%" />
+<!-- Automated Contribution Snake (updates daily via GitHub Actions) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammed790/mohammed790/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohammed790/mohammed790/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/mohammed790/mohammed790/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 
