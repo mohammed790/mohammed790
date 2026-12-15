@@ -24,8 +24,6 @@
 <a href="https://github.com/mohammed790?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-Explore%20Work-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
 </a>
-&nbsp;
-<img src="https://img.shields.io/badge/Location-Giza%2C%20Egypt-10B981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Giza, Egypt" />
 
 <br/><br/>
 
