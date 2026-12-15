@@ -27,16 +27,21 @@
 &nbsp;
 <img src="https://img.shields.io/badge/Location-Giza%2C%20Egypt-10B981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Giza, Egypt" />
 
+<br/><br/>
+
+<!-- Custom 3-Column Experience & Craft Highlights -->
+<img src="./assets/highlights.svg" alt="Engineering, Product Design & Teaching Highlights" width="100%" />
+
 </div>
 
 ---
 
 ### 👨‍💻 About Me
 
-I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, and **Programming Instructor** with a B.Sc. in **Computer Science / Game Development & Design**. I bridge product thinking, design systems, and full-stack engineering to build fast, human-centered software.
+I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, and **Programming Instructor** with a B.Sc. in **Computer Science / Game Development & Design**. I bridge product thinking, design systems, and full-stack engineering to ship fast, human-centered software.
 
-- ⚡ **Full-Stack Engineering:** Building resilient **React, Next.js & TypeScript** interfaces (optimistic mutations, virtualization, RBAC, real-time WebSockets) backed by **Node.js, Express, PHP/Laravel, Python**, and relational SQL databases.
-- 🎨 **Product & UI/UX Design:** Google UX Certified designer with hands-on product design experience (**Dailymealz**, **webocean**) across Figma, Adobe XD, design systems, accessibility (`a11y`), and usability testing.
+- ⚡ **Full-Stack Engineering:** Building resilient **React, Next.js & TypeScript** interfaces (e-commerce storefronts, optimistic mutations, virtualization, RBAC, real-time WebSockets) backed by **Node.js, Express 5, PHP/Laravel, Python**, and relational SQL databases.
+- 🎨 **Product & UI/UX Design:** Google UX Certified designer with real-world product design experience (**Dailymealz**, **webocean**) across Figma, Adobe XD, design systems, accessibility (`a11y`), and usability testing.
 - 🤖 **AI, Interactive Systems & Teaching:** Full-time Programming Instructor at **iSchool** (formerly **Almentor** / MCIT scholarship), mentoring students across Python, AI/ML fundamentals, FlutterFlow/Dart, Unity, and Godot.
 - 🐧 **Engineering Craft:** Strong focus on **Linux OS**, automated & API testing (**Vitest**, **React Testing Library**, **Postman**), clean architecture (**SOLID**, **OOP**, **Design Patterns**), and continuous learning.
 
@@ -71,6 +76,19 @@ I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, an
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/mohammed790/nova-commerce">
+        <strong>🛍️ NovaCommerce — Full-Stack E-Commerce</strong>
+      </a>
+      <br/><br/>
+      Precision studio hardware storefront &amp; Express 5 JSON REST API:
+      <ul>
+        <li>🔎 <strong>Real-time search, filters, sorting</strong> &amp; quick-view variant picker</li>
+        <li>🛒 <strong>Persistent cart drawer</strong> with free-shipping bar, promo codes (<code>NOVA20</code>) &amp; checkout flow</li>
+        <li>🧪 <strong>Vitest unit test suite</strong> + Express 5 API + automated <strong>GitHub Actions</strong> CI/CD</li>
+      </ul>
+      <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind v4</code> · <code>Express 5</code> · <code>Vitest</code>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/mohammed790/kanban-board">
         <strong>🗂️ KanbanFlow — Optimistic Kanban Board</strong>
       </a>
@@ -83,6 +101,8 @@ I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, an
       </ul>
       <code>React 18</code> · <code>TypeScript</code> · <code>Vite 8</code> · <code>Tailwind v4</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mohammed790/tenant-analytics-dashboard">
         <strong>📊 Multi-Tenant Analytics Dashboard</strong>
@@ -96,8 +116,6 @@ I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, an
       </ul>
       <code>React 19</code> · <code>TypeScript</code> · <code>Vite 8</code> · <code>Vitest</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mohammed790/express">
         <strong>⚙️ Express 5 CRUD &amp; Node.js Internals</strong>
@@ -110,18 +128,6 @@ I'm **Mohammed Adel**, a **Software Engineer**, **Product & UI/UX Designer**, an
         <li>🧪 Includes ready-to-import <strong>Postman collection</strong> for endpoint testing</li>
       </ul>
       <code>Node.js</code> · <code>Express 5</code> · <code>JSON</code> · <code>Postman</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mohammed790/core-module">
-        <strong>🧩 Node.js Core Modules Lab</strong>
-      </a>
-      <br/><br/>
-      Hands-on backend implementations built directly on top of Node's standard library:
-      <ul>
-        <li>📦 Practical modules using native filesystem, path, streams, and event primitives</li>
-        <li>🏗️ Clean, zero-dependency JavaScript patterns for server-side fundamentals</li>
-      </ul>
-      <code>Node.js</code> · <code>JavaScript</code> · <code>Core Modules</code>
     </td>
   </tr>
 </table>
